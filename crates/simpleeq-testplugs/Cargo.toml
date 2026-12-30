@@ -1,0 +1,18 @@
+[package]
+name = "simpleeq-testplugs"
+version = "0.1.0"
+edition = "2024"
+description = "Tiny VST2 and VST3 gain plugins that the host tests load"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+vst3 = "0.3.0"
+windows-sys = { version = "0.101.0", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_System_LibraryLoader",
+    "Win32_UI_WindowsAndMessaging",
+] }

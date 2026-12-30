@@ -1,0 +1,23 @@
+[
+  {
+    "version": "1.0.0",
+    "uk": [
+      "Перша версія SimpleEQ: еквалайзер для навушників і мікрофона з графіком, Gain і твоїми плагінами VST",
+      "Корекція для тисяч моделей навушників з AutoEq",
+      "Свої профілі для кожного пристрою, прослуховування себе, порівняння до і після",
+      "Дві теми, чорна й біла, і три мови"
+    ],
+    "en": [
+      "The first version of SimpleEQ: an equalizer for headphones and microphone with a graph, Gain and your own VST plugins",
+      "Correction for thousands of headphone models, from AutoEq",
+      "Profiles of your own for every device, hearing yourself, comparing before and after",
+      "Two looks, black and white, and three languages"
+    ],
+    "ru": [
+      "Первая версия SimpleEQ: эквалайзер для наушников и микрофона с графиком, Gain и твоими плагинами VST",
+      "Коррекция для тысяч моделей наушников из AutoEq",
+      "Свои профили для каждого устройства, прослушивание себя, сравнение до и после",
+      "Две темы, чёрная и белая, и три языка"
+    ]
+  }
+]

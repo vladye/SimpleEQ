@@ -1,0 +1,33 @@
+name: Problem
+description: Something does not work or sounds wrong
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead? English, Ukrainian and Russian are all fine.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SimpleEQ version
+      description: On the Settings page
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2
+  - type: input
+    id: device
+    attributes:
+      label: Headphones or microphone
+      placeholder: USB microphone, 48 kHz
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin, if one is involved
+      placeholder: Name, version, VST2 or VST3

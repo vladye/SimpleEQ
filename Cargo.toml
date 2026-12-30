@@ -1,0 +1,58 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+lto = "thin"
+panic = "unwind"
+strip = true
+
+# What others get. The window is made for size, whatever touches sound or draws the graph for speed.
+# The module inside Windows keeps the profile above, so that it stays the same file.
+# Nothing in the app catches a panic, so it ends at once instead of carrying the code to unwind:
+# a fifth of the file. The sound then passes unchanged within two seconds, as after any end.
+[profile.app]
+inherits = "release"
+panic = "abort"
+lto = "fat"
+codegen-units = 1
+opt-level = "z"
+
+[profile.app.package.simpleeq-app]
+opt-level = "s"
+
+[profile.app.package.simpleeq-core]
+opt-level = 3
+
+[profile.app.package.simpleeq-host]
+opt-level = "s"
+
+[profile.app.package.gpui]
+opt-level = "s"
+
+[profile.app.package.gpui_renderer_d3d11]
+opt-level = "s"
+
+[profile.app.package.taffy]
+opt-level = "s"
+
+# For trying out a change, see fast.ps1. Libraries are compiled once and stay fast.
+[profile.fast]
+inherits = "release"
+opt-level = 1
+lto = "off"
+strip = false
+debug = false
+incremental = true
+codegen-units = 256
+
+[profile.fast.package."*"]
+opt-level = 3
+codegen-units = 16
+
+# The sound itself has to keep up even here.
+[profile.fast.package.simpleeq-core]
+opt-level = 3

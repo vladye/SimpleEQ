@@ -1,0 +1,7 @@
+/target
+/dist
+
+# Local toolchain and notes
+/_rust
+/design
+/dev.ps1
